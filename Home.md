@@ -13,7 +13,7 @@ PWA Weather app with pollution and optional marine weather.
 
 
 **Website**
-[my weather](https://bamboo-net.de/myWeather/)
+[my weather](https://www.hase-zheng.net/myWeather/)
 
 **Screenshots**
 
